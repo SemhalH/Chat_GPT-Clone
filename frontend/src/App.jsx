@@ -6,7 +6,7 @@ import MessageList from './components/MessageList/MessageList';
 import ChatInput from './components/ChatInput/ChatInput';
 import './App.css';
 
-const API_URL = import.meta.env.VITE_API_URL;
+const API_BASE_URL = import.meta.env.VITE_API_URL;
 
 function App() {
   const [conversations, setConversations] = useState([]);
@@ -27,7 +27,7 @@ function App() {
 
   const fetchConversations = async () => {
     try {
-      const response = await axios.get(`${API_URL}/chat/conversations`);
+      const response = await axios.get(`${API_BASE_URL}/chat/conversations`);
       if (response.data.success) {
         setConversations(response.data.data.conversations);
       }
