@@ -6,7 +6,7 @@
 
 **An intelligent conversational assistant for programming, software engineering, and computer science.**
 
-[🚀 Live Demo](YOUR_FRONTEND_URL) · [📂 GitHub Repository](https://github.com/SemhalH/Chat_GPT-Clone)
+[🚀 Live Demo](https://chat-gpt-clone-pearl-omega.vercel.app/) · [📂 GitHub Repository](https://github.com/SemhalH/Chat_GPT-Clone)
 
 </div>
 
@@ -15,20 +15,14 @@
 ## 🚀 Live Demo
 
 <p align="center">
-  <a href="YOUR_FRONTEND_URL">
+  <a href="https://chat-gpt-clone-pearl-omega.vercel.app/">
     <strong>🌐 Try the Live Application</strong>
   </a>
 </p>
 
 Experience the application live and explore AI-powered conversations, technical questions, and intelligent responses.
 
-**Live Application:** [Open ChatGPT Clone](YOUR_FRONTEND_URL)
-
-> Replace `YOUR_FRONTEND_URL` with your deployed frontend URL.
-
 ### Application Preview
-
-<!-- Replace the placeholder below with a screenshot or an animated GIF of your application. -->
 
 <p align="center">
   <img src="screenshots/chat-demo.gif" alt="ChatGPT Clone Demo" width="850"/>
