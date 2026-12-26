@@ -10,19 +10,6 @@
 
 </div>
 
----
-
-## 🚀 Live Demo
-
-<p align="center">
-  <a href="https://chat-gpt-clone-pearl-omega.vercel.app/">
-    <strong>🌐 Try the Live Application</strong>
-  </a>
-</p>
-
-Experience the application live and explore AI-powered conversations, technical questions, and intelligent responses.
-
-### Application Preview
 
 <p align="center">
   <img src="screenshots/chat-demo.gif" alt="ChatGPT Clone Demo" width="850"/>
